@@ -42,4 +42,3 @@ src/
 5. Click **Run** to execute the application.
 
 ---
-*Developed as part of the CINELWeek 2026 project curriculum.*
